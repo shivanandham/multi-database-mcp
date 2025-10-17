@@ -46,7 +46,27 @@ Traditional MCP database servers require you to:
 
 ## 🚀 Quick Start
 
-### 1. Installation
+### Option 1: Simple Installation (Recommended)
+
+**No cloning or npm install required!** Just add this to your Cursor configuration:
+
+1. **Add to your `.cursor/mcp.json` file:**
+```json
+{
+  "mcpServers": {
+    "multi-database": {
+      "command": "npx",
+      "args": ["-y", "multi-database-mcp"]
+    }
+  }
+}
+```
+
+2. **Restart Cursor** - That's it! The MCP server will be automatically downloaded and run when needed.
+
+### Option 2: Manual Installation
+
+If you prefer to install manually:
 
 ```bash
 # Clone the repository
@@ -110,9 +130,9 @@ Then edit `databases.json` to add your database connections:
 }
 ```
 
-### 3. Configure Cursor IDE
+### 3. Configure Cursor IDE (Manual Installation Only)
 
-Add the MCP server to your Cursor configuration (`~/project_root_directory/.cursor/mcp.json`):
+If you chose manual installation, add the MCP server to your Cursor configuration (`~/project_root_directory/.cursor/mcp.json`):
 
 ```json
 {
@@ -349,6 +369,14 @@ The Multi-Database MCP Server consists of:
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
+
+## 🚀 For Maintainers
+
+If you're maintaining this package, see the [DEPLOYMENT.md](DEPLOYMENT.md) guide for:
+- Publishing to npm
+- Version management
+- Release workflows
+- Package maintenance
 
 ## 📝 License
 

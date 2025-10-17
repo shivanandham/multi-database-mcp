@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "multi-database": {
+      "command": "npx",
+      "args": ["-y", "multi-database-mcp"]
+    }
+  }
+}
