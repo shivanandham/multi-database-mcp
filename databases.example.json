@@ -1,0 +1,22 @@
+{
+  "databases": [
+    {
+      "name": "main_app",
+      "type": "postgresql",
+      "url": "postgresql://username:password@localhost:5432/main_app",
+      "description": "Main application database"
+    },
+    {
+      "name": "analytics",
+      "type": "postgresql",
+      "url": "postgresql://username:password@localhost:5432/analytics",
+      "description": "Analytics and reporting database"
+    },
+    {
+      "name": "staging",
+      "type": "postgresql",
+      "url": "postgresql://username:password@localhost:5432/staging",
+      "description": "Staging environment database"
+    }
+  ]
+}

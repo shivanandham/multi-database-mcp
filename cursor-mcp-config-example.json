@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "multi-database": {
+      "command": "node",
+      "args": [
+        "/path/to/multi-database-mcp/server.js"
+      ]
+    }
+  }
+}

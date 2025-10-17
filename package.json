@@ -1,0 +1,42 @@
+{
+  "name": "multi-database-mcp",
+  "version": "1.0.0",
+  "description": "A comprehensive multi-database MCP server that provides unified access to multiple databases through a single interface",
+  "license": "MIT",
+  "author": "Shivanandham",
+  "homepage": "https://github.com/shivanandham/multi-database-mcp",
+  "bugs": "https://github.com/shivanandham/multi-database-mcp/issues",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "multi-database-mcp": "server.js"
+  },
+  "files": [
+    "server.js",
+    "databases.json",
+    "databases.example.json",
+    "test.js",
+    "cursor-mcp-config-example.json",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "pg": "^8.16.3"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "database",
+    "postgresql",
+    "multi-database",
+    "cursor",
+    "claude"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
