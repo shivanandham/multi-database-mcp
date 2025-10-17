@@ -23,6 +23,7 @@ Traditional MCP database servers require you to:
 - **Unified Interface**: Single MCP server handles all your database connections
 - **Auto-Discovery**: Automatically discovers databases from configuration
 - **Rich Query Interface**: Execute SQL queries, explore schemas, and manage data
+- **AI Agent Integration**: Add and manage databases through AI agents and chat interfaces
 - **Cursor Integration**: Seamless integration with Cursor IDE's AI features
 
 ## 🛠️ Available Tools
@@ -58,7 +59,24 @@ npm install
 
 ### 2. Configure Your Databases
 
-Copy the example configuration and edit it with your database connections:
+You have two options to configure your databases:
+
+#### Option A: Via AI Agent/Chat (Recommended)
+**📹 Video Demo**: [How to Add a Database Initially](https://youtu.be/JIshoepIJxw) - See how to add a database using AI agent/chat interface
+
+Simply ask your AI agent to add databases using natural language:
+- *"Add a database with URL postgresql://user:password@localhost:5432/main_app"*
+- *"Connect to my analytics database at postgresql://user:password@localhost:5432/analytics"*
+
+The AI agent will automatically:
+- Test the connection
+- Extract the database name
+- Add it to your configuration
+- Make it immediately available
+
+#### Option B: Via File Configuration
+
+Copy the example configuration and edit it manually:
 
 ```bash
 # Copy the example configuration
@@ -94,7 +112,7 @@ Then edit `databases.json` to add your database connections:
 
 ### 3. Configure Cursor IDE
 
-Add the MCP server to your Cursor configuration (`~/.cursor/mcp.json`):
+Add the MCP server to your Cursor configuration (`~/project_root_directory/.cursor/mcp.json`):
 
 ```json
 {
@@ -112,6 +130,8 @@ Add the MCP server to your Cursor configuration (`~/.cursor/mcp.json`):
 ### 4. Restart Cursor
 
 Restart Cursor IDE to load the new MCP server.
+
+**📹 Video Demo**: [Auto-Switch/Load Database on Startup](https://youtu.be/EccvwYJbBPM) - See how the database automatically switches/loads on MCP server startup
 
 ## 💡 Usage Examples
 
@@ -150,9 +170,16 @@ describe_table table_name="users"
 ```
 
 ### Add a New Database
+
+**Via AI Agent/Chat:**
+Simply ask your AI agent: *"Add a production database with URL postgresql://user:pass@prod.example.com:5432/prod_db"*
+
+**Via Direct Command:**
 ```
 add_database url="postgresql://user:pass@prod.example.com:5432/prod_db"
 ```
+
+**📹 Video Demo**: [Production Database Management](https://youtu.be/HuJ3CQKi3b0) - See how to add a production database and switch between local and production databases
 
 ## 🔧 Configuration
 
@@ -187,8 +214,8 @@ npm test
 
 ## ➕ Adding New Databases
 
-### Method 1: Via Chat Interface (Recommended)
-Use the `add_database` tool directly in your chat:
+### Method 1: Via AI Agent/Chat Interface (Recommended)
+Use the `add_database` tool directly through AI agents or chat interfaces:
 
 **Required:**
 - `url` - PostgreSQL connection string
@@ -227,12 +254,14 @@ Edit `databases.json` and add a new entry:
 }
 ```
 
-**Benefits of using the chat interface:**
+**Benefits of using AI agents/chat interface:**
 - ✅ **Connection testing** - Validates the database before adding
 - ✅ **Automatic name extraction** - Database name extracted from URL
 - ✅ **Automatic saving** - Updates the configuration file
 - ✅ **Immediate availability** - No restart required
 - ✅ **Error handling** - Clear error messages for invalid connections
+- ✅ **Natural language** - Add databases using conversational commands
+- ✅ **AI assistance** - Get help with connection strings and troubleshooting
 
 ## 🏗️ Workspace-Based Database Detection
 
@@ -334,7 +363,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 - **Issues**: [GitHub Issues](https://github.com/shivanandham/multi-database-mcp/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/shivanandham/multi-database-mcp/discussions)
 - **Documentation**: [Wiki](https://github.com/shivanandham/multi-database-mcp/wiki)
 
 ---
